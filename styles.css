@@ -375,3 +375,10 @@ input:focus, select:focus { outline: none; border-color: var(--amber); box-shado
 ::-webkit-scrollbar-track { background: var(--black); }
 ::-webkit-scrollbar-thumb { background: var(--mid-gray); border-radius: 10px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--light-gray); }
+
+/* Home section boxes */
+.section-boxes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 2rem 0; }
+.section-box { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 1.5rem 1rem; color: var(--white); text-decoration: none; transition: 0.2s; }
+.section-box i { font-style: normal; font-size: 1.6rem; color: var(--amber); }
+.section-box:hover, .section-box:active { border-color: var(--amber); transform: translateY(-2px); }
+@media (max-width: 700px) { .section-boxes { grid-template-columns: repeat(2, 1fr); } }
